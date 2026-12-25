@@ -18,6 +18,6 @@
   "homepage": "https://alexandre-martin.fr",
   "devDependencies": {
     "cssnano": "^7.0.6",
-    "parcel": "^2.13.3"
+    "parcel": "^2.16.4"
   }
 }
