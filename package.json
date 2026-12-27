@@ -19,5 +19,8 @@
   "devDependencies": {
     "cssnano": "^10.2.0",
     "parcel": "^2.16.4"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
   }
 }
